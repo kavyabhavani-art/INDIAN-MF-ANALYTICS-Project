@@ -1,0 +1,126 @@
+DAY 1 - DATA QUALITY REPORT
+========================================
+
+Fund master records: 40
+NAV history records: 46000
+
+UNIQUE FUND HOUSES:
+Aditya Birla Sun Life MF
+Axis Mutual Fund
+DSP Mutual Fund
+HDFC Mutual Fund
+ICICI Prudential MF
+Kotak Mahindra MF
+Mirae Asset MF
+Nippon India MF
+SBI Mutual Fund
+UTI Mutual Fund
+
+CATEGORIES:
+Debt
+Equity
+
+SUB-CATEGORIES:
+ELSS
+Flexi Cap
+Gilt
+Index
+Index/ETF
+Large & Mid Cap
+Large Cap
+Liquid
+Mid Cap
+Short Duration
+Small Cap
+Value
+
+RISK CATEGORIES:
+High
+Low
+Moderate
+Moderately High
+Very High
+
+AMFI CODE VALIDATION
+Fund master codes: 40
+NAV codes: 40
+Missing codes: set()
+Validation successful: True
+
+DATA QUALITY CHECKS
+========================================
+
+Dataset: 01_fund_master.csv
+Rows: 40
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 02_nav_history.csv
+Rows: 46000
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 03_aum_by_fund_house.csv
+Rows: 90
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 04_monthly_sip_inflows.csv
+Rows: 48
+Missing values: 12
+Duplicate rows: 0
+
+Dataset: 05_category_inflows.csv
+Rows: 144
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 06_industry_folio_count.csv
+Rows: 21
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 07_scheme_performance.csv
+Rows: 40
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 08_investor_transactions.csv
+Rows: 32778
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 09_portfolio_holdings.csv
+Rows: 322
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 10_benchmark_indices.csv
+Rows: 8050
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: SBI_Large_Cap_NAV.csv
+Rows: 5090
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: HDFC_Large_Cap_NAV.csv
+Rows: 5099
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: ICICI_Prudential_Large_Cap_NAV.csv
+Rows: 4568
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: Nippon_India_Large_Cap_NAV.csv
+Rows: 4763
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: Axis_Large_Cap_NAV.csv
+Rows: 4185
+Missing values: 0
+Duplicate rows: 0
